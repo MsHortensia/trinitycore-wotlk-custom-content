@@ -142,7 +142,7 @@ heyitsbench (and everyone who helped them): https://github.com/heyitsbench/mod-w
 
 I modified some of their files and learned from their guides and work.
 
-Scarn, for creating WoW Blender Studio: https://gitlab.com/skarnproject/blender-wow-studio
+Skarn, for creating WoW Blender Studio: https://gitlab.com/skarnproject/blender-wow-studio
 
 Very special thanks, because without it, I would never have been able to modify or create any models.
 
